@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVOLVE — Merge Evolution</title>
+<meta name="description" content="EVOLVE: un 2048 cosmico. Fondi atomi in vita, menti e galassie. 22 stadi da scoprire.">
+<style>
+  :root{--bg0:#070b1c;--bg1:#0c1230;--cell:#161d40;--edge:#28305c;--txt:#eef2ff;
+    --accent:#36f0d0;--accent2:#8b7bff;--gold:#ffd24a;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--txt);
+    background:radial-gradient(1100px 700px at 15% -10%,#2a1d5e 0%,transparent 50%),
+      radial-gradient(900px 800px at 115% 5%,#1d4a6b 0%,transparent 48%),
+      linear-gradient(180deg,var(--bg0),var(--bg1));min-height:100vh;line-height:1.6;}
+  .wrap{max-width:900px;margin:0 auto;padding:40px 20px 60px;}
+  header{text-align:center;margin-bottom:36px;}
+  .icon{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 40px rgba(0,0,0,.5);}
+  h1{font-size:46px;font-weight:900;letter-spacing:2px;margin-top:18px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2),var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;}
+  .tag{opacity:.7;font-size:16px;letter-spacing:2px;text-transform:uppercase;margin-top:4px;}
+  .hero{width:100%;border-radius:16px;border:1px solid var(--edge);margin:26px 0;}
+  .pitch{font-size:18px;opacity:.92;max-width:680px;margin:0 auto 30px;text-align:center;}
+  .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:30px;
+    padding:10px 22px;font-weight:700;letter-spacing:1px;}
+  .center{text-align:center;}
+  h2{color:var(--accent);font-size:22px;margin:34px 0 14px;}
+  ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
+  li{padding-left:22px;position:relative;opacity:.9;}
+  li::before{content:"▸";position:absolute;left:0;color:var(--accent2);}
+  .shots{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:16px;}
+  .shots img{width:220px;border-radius:18px;border:1px solid var(--edge);box-shadow:0 10px 30px rgba(0,0,0,.45);}
+  a{color:var(--accent);}
+  footer{margin-top:50px;text-align:center;opacity:.55;font-size:13px;}
+  @media(max-width:600px){ul{grid-template-columns:1fr;} h1{font-size:36px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="assets/icon_512.png" alt="EVOLVE icon">
+    <h1>EVOLVE</h1>
+    <div class="tag">Atom to Galactic Mind</div>
+  </header>
+
+  <img class="hero" src="assets/feature_graphic_1024x500.png" alt="EVOLVE">
+
+  <p class="pitch">Un 2048 in chiave cosmica: invece dei numeri, fondi i mattoni dell'universo.
+  Due tessere uguali si uniscono nello stadio successivo dell'evoluzione — da un singolo
+  <strong>Atomo</strong> fino alla <strong>Mente Galattica</strong>. La catena è nascosta:
+  ogni partita è una scoperta. Fin dove arriverai?</p>
+
+  <div class="center"><span class="badge">Presto su Google Play</span></div>
+
+  <h2>Caratteristiche</h2>
+  <ul>
+    <li>2048 puro su griglia 5×5</li>
+    <li>22 stadi evolutivi da sbloccare</li>
+    <li>Collezione anti-spoiler X/22</li>
+    <li>Animazioni neon e feedback tattile</li>
+    <li>Record personale e risultato condivisibile</li>
+    <li>10 lingue, sessioni brevi</li>
+  </ul>
+
+  <h2>Screenshot</h2>
+  <div class="shots">
+    <img src="assets/screenshot_1.png" alt="EVOLVE gameplay 1">
+    <img src="assets/screenshot_2.png" alt="EVOLVE gameplay 2">
+  </div>
+
+  <footer>
+    <a href="https://giuseppesorge.github.io/evolve-privacy/">Privacy Policy</a> ·
+    <a href="mailto:giuseppe.sorge90@gmail.com">giuseppe.sorge90@gmail.com</a><br>
+    © 2026 EVOLVE
+  </footer>
+</div>
+</body>
+</html>
